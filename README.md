@@ -1,366 +1,583 @@
-### Hi there 👋
-<div id="header" align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDFxdGI5aThraWc2MXhneno5bGZuN2l5N3dmaW5mdzM1aTkzY2hrbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="600" height="300"/>
-</div>
+<div align="center">
 
+# Hi, I'm Kushal Gudibandi 👋
 
-<p>
-  I'm Kushal Eshwar Reddy Gudibandi ✨
-</p>
+### AI/ML Engineer @ Apple
 
-<p>
-  🔬 I’ve worked on projects across AI, machine learning, software engineering, LLMs, Python, and data analysis.
-</p>
-
-<p>
-  🌱 I enjoy building software systems and applying large language models and data-driven techniques to solve meaningful, real-world problems.
-</p>
-
-<p>
-  💞️ I’m open to collaborating on software engineering, AI/ML, NLP, and data-focused projects—especially those centered on scalable systems and intelligent analytics.
-</p>
-
-<p>
-  💬 Feel free to reach out if you want to talk about software engineering, LLMs, AI/ML, NLP, Python, Java, SQL, HTML, or CSS.
-</p>
-
+**Agentic AI • LLMs • RAG • NLP • Computer Vision • ML Infrastructure • MLOps**
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Site-blue?style=for-the-badge&logo=react&logoColor=white)](https://kushal-eshwar.github.io/PortfolioWebsite/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushal-eshwar-reddy-gudibandi-b92420167/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kushalgudibandi@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kushal-eshwar)
 
-## 🏆 Key Achievements
-
-<table>
-<tr>
-<td width="50%">
-
-```diff
-@@            Applied Generative AI & LLM Systems           @@
-→ Designed and implemented LLM-powered analytics and summarization pipelines
-→ Built RAG-style workflows combining structured data, and embeddings
-→ 35–45% reduction in manual analysis and reporting effort using AI-driven insights
-→ Applied prompt engineering techniques to improve reasoning quality
-```
-
-</td>
-<td width="50%">
-
-```diff
-@@              AI-Driven Data & Analytics Optimization              @@
-→ Optimized AI-enabled data pipelines for faster insight delivery
-→ Improved analytics response time by 25–35%
-→ Designed cost-efficient AI workflows for scalable systems
-→ Strengthened data quality feeding downstream AI models
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-```diff
-@@                Production-Grade AI Systems               @@
-→ Built reliable, production-ready AI analytics workflows
-→ Ensured high availability for AI-driven reporting systems
-→ Implemented automated monitoring and validation checks
-→ Enabled reproducible AI experiments and evaluations
-```
-
-</td>
-<td width="50%">
-
-```diff
-@@              MLOps / AI Operations Excellence              @@
-→ Streamlined model experimentation and deployment workflows
-→ Improved iteration speed by 40%+ across AI pipelines
-→ Standardized versioning, logging, and configuration for AI systems
-→ Ensured audit-ready governance and traceability
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-```diff
-@@               NLP & Intelligent Analytics                    @@
-→ Applied NLP for sentiment analysis and text classification
-→ Improved signal quality in text analytics by 10–20%
-→ Built AI-assisted summaries for unstructured data
-→ Used embeddings for semantic search and context retrieval
-```
-
-</td>
-<td width="50%">
-
-```diff
-@@              AI-First Problem Solving              @@
-→ Translated business problems into AI-driven solutions
-→ Delivered actionable insights using AI-enabled analytics
-→ Collaborated across teams to deploy intelligent systems
-→ Focused on scalable, real-world AI impact
-```
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-## 🛠️ Tech Arsenal
+## 👨‍💻 About Me
 
-<div align="center">
+I'm an **AI/ML Engineer** focused on building production systems across **Agentic AI, Large Language Models, NLP, RAG, Computer Vision, multimodal AI, and ML infrastructure**.
 
-### 🧠 Applied AI & Generative Intelligence
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-🦜-121212?style=for-the-badge)
+My work spans the full AI lifecycle — understanding business and technical problems, designing architectures, building rapid prototypes, training and evaluating models, integrating APIs and enterprise data, and deploying reliable AI systems at scale.
 
+A part of my work is **forward-deployed in nature**: partnering closely with engineering, product, and business stakeholders, translating ambiguous requirements into technical architectures, building prototypes, integrating existing systems, and turning successful AI concepts into production applications.
 
-**Focus Areas:** `Applied Generative AI` • `NLP` • `Prompt Engineering` • `Text Summarization` • `Semantic Search` • `Embedding-based Retrieval`
+I've worked on **AI agents and LLM-powered systems** using multi-step orchestration, LangGraph-style workflows, MCP integrations, tool/function calling, embeddings, semantic search, reranking, RAG, structured outputs, state management, retries, validation, and human-in-the-loop controls.
 
-### 🚀 Machine Learning & Analytics
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white)
+On the core ML side, my experience includes **model training, fine-tuning, evaluation, inference optimization, NLP, computer vision, retrieval, VLMs, and multimodal systems** using Python, PyTorch, TensorFlow, Scikit-learn, and modern ML frameworks.
+
+I also work extensively on the infrastructure around AI systems — **FastAPI, Kafka, Spark, Apache Beam/Dataflow, Docker, Kubernetes, CI/CD, observability, model monitoring, distributed inference, and production reliability**.
+
+---
+
+## 🎯 Core Expertise
+
+- 🤖 **AI Agents & Agentic AI**
+- 🧠 **Large Language Models (LLMs)**
+- 🔎 **RAG, Embeddings & Vector Search**
+- 🔗 **LangGraph, MCP & Tool Calling**
+- 💬 **NLP & Semantic Retrieval**
+- 🏋️ **Model Training, Fine-Tuning & Evaluation**
+- 👁️ **Computer Vision & Multimodal AI**
+- ⚡ **Model Inference & Performance Optimization**
+- 🏗️ **ML Infrastructure & Model Serving**
+- 🚀 **MLOps / LLMOps**
+- 🔌 **Enterprise Integrations & APIs**
+- ☁️ **Cloud, Kubernetes, CI/CD & Observability**
+- 🤝 **Forward-Deployed / Applied AI Engineering**
+
+---
+
+## 🤖 Agentic AI & LLM Systems
+
+I build AI systems that go beyond simple prompt-response workflows.
+
+My work includes:
+
+- Multi-step AI agents
+- Agent orchestration
+- LangGraph-style workflows
+- MCP integrations
+- Custom tool interfaces
+- Function/tool calling
+- State and checkpoint management
+- Retry and fallback logic
+- Structured model outputs
+- Context management
+- Human-in-the-loop approval
+- Agent evaluation
+- RAG pipelines
+- Semantic retrieval
+- Embeddings and vector search
+- Reranking
+- Open-source and hosted LLM integration
+
+---
+
+## 🧠 Machine Learning & Deep Learning
+
+My ML experience covers both traditional machine learning and modern deep-learning systems.
+
+**Areas:**
+
+`Classification` • `Regression` • `Clustering` • `Forecasting`  
+`NLP` • `Computer Vision` • `Retrieval` • `Ranking`  
+`Representation Learning` • `Embeddings` • `Multimodal AI`
+
+**Model Lifecycle:**
+
+`Data Preparation` • `Feature Engineering` • `Training`  
+`Fine-Tuning` • `Hyperparameter Optimization`  
+`Evaluation` • `Benchmarking` • `Inference`  
+`Regression Testing` • `Failure Analysis` • `Monitoring`
+
+---
+
+## 👁️ Computer Vision & Multimodal AI
+
+I've worked on production computer-vision and VLM systems involving:
+
+- Object detection
+- Feature matching
+- Image embeddings
+- Semantic similarity
+- Visual retrieval
+- Multimodal inference
+- Vision-language models
+
+### Models & Frameworks
+
+`DAMO-YOLO` • `LightGlue` • `SuperPoint` • `SigLIP` • `DINOv2`  
+`PyTorch` • `TensorFlow` • `OpenCV` • `Transformers`
+
+---
+
+## 🏗️ AI Infrastructure & MLOps
+
+I enjoy working on the systems that make AI reliable after the model leaves the notebook.
+
+### Model Serving
+
+`FastAPI` • `REST` • `gRPC` • `Async Processing`  
+`Distributed Inference` • `Batching` • `Model Serving`
+
+### Data & Streaming
+
+`Kafka` • `Apache Spark` • `PySpark`  
+`Apache Beam` • `GCP Dataflow` • `SQL`
+
+### Containers & Orchestration
+
+`Docker` • `Kubernetes` • `Helm` • `Terraform`
+
+### MLOps
+
+`MLflow` • `CI/CD` • `Experiment Tracking`  
+`Automated Evaluation` • `Model Monitoring`  
+`Deployment Automation` • `Regression Detection`
+
+### Observability
+
+`Prometheus` • `Grafana` • `Datadog`  
+`OpenTelemetry` • `Structured Logging`  
+`Metrics` • `Tracing` • `Alerting`
+
+---
+
+# 💼 Professional Experience
+
+---
+
+<details open>
+<summary><b>🍎 AI/ML Engineer — Apple</b> <i>(Jun 2026 – Present | Cupertino, CA)</i></summary>
+
+<br>
+
+I work across production **AI/ML, Agentic AI, VLM, model-serving, and platform systems**, with ownership spanning model execution, backend services, distributed pipelines, evaluation, deployment, and production reliability.
+
+### 🤖 Agentic AI & AI Platforms
+
+- Build AI agents and agentic workflows using **LLMs, LangGraph-style orchestration, MCP/tool integrations, function calling, state management, retries, validation, and human-in-the-loop controls**.
+- Work on **Alex**, an internal agent platform supporting multi-step engineering workflows and automation.
+- Build systems where agents interact with engineering tools, internal APIs, repositories, configuration, infrastructure, and deployment workflows.
+- Design workflows that separate planning, execution, validation, state management, and higher-risk approval steps.
+
+### 👁️ StoreFront & VLM Systems
+
+- Work on **StoreFront** production AI workflows spanning image ingestion, distributed processing, model execution, post-processing, aggregation, persistence, and serving.
+- Support a production computer-vision stack using **DAMO-YOLO, LightGlue/SuperPoint, SigLIP, and DINOv2**.
+- Work across detection, feature matching, semantic similarity, embeddings, visual retrieval, and multimodal inference.
+- Profile and optimize latency-sensitive inference paths, including a critical **143 ms inference budget**.
+
+### 🗺️ Plano Sync & LOB
+
+- Work across **Plano Sync** and **LOB** workflows supporting large-scale AI use cases.
+- Support ingestion, validation, synchronization, and downstream AI workflows for **50,000+ planograms across 50K+ stores worldwide**.
+- Build reliable data and model workflows around reference data, schemas, validation, persistence, and downstream inference.
+
+### 🏗️ ML Infrastructure
+
+- Build and operate distributed AI pipelines using **Kafka, Apache Beam/Dataflow, FastAPI, Kubernetes, CI/CD, and persistent storage**.
+- Work on asynchronous processing, failure recovery, dead-letter handling, service integrations, and production observability.
+- Build evaluation and monitoring workflows around model quality, latency, throughput, reliability, and production regressions.
+
+### 🤝 Cross-Functional AI Delivery
+
+- Partner with product, platform, ML, infrastructure, and engineering stakeholders.
+- Translate ambiguous business and technical requirements into architectures, prototypes, integrations, and scalable production solutions.
+- Participate across design, implementation, validation, deployment, monitoring, debugging, and operational support.
+
+### 🛠️ Tech Stack
+
+**AI / ML:**  
+`LLMs` `VLMs` `PyTorch` `Computer Vision` `Model Evaluation` `Embeddings` `Multimodal AI`
+
+**Agentic AI:**  
+`AI Agents` `LangGraph-style Orchestration` `MCP` `Tool Calling` `Human-in-the-Loop`
+
+**Backend:**  
+`Python` `FastAPI` `REST APIs` `Async Processing`
+
+**Data:**  
+`Kafka` `Apache Beam` `GCP Dataflow`
+
+**Infrastructure:**  
+`Docker` `Kubernetes` `CI/CD` `Distributed Systems`
+
+**Observability:**  
+`Prometheus` `Grafana` `Datadog` `OpenTelemetry`
+
+</details>
+
+---
+
+<details>
+<summary><b>🏛️ AI Engineer — State of Florida</b> <i>(Nov 2024 – May 2026 | Tallahassee, FL)</i></summary>
+
+<br>
+
+Worked on enterprise **machine learning, NLP, retrieval, analytics, data systems, and production AI workflows**.
+
+### 🧠 Applied AI & NLP
+
+- Built NLP, retrieval, classification, and machine-learning applications using **Python, PyTorch, Scikit-learn, embeddings, semantic search, and feature engineering**.
+- Worked with structured and unstructured enterprise data across operational use cases.
+- Built AI-assisted workflows for information retrieval, classification, analysis, and decision support.
+
+### 🔎 Retrieval & Search
+
+- Developed embedding-based retrieval and vector-search workflows.
+- Used semantic similarity and document retrieval to support AI-powered enterprise applications.
+- Built API-based workflows that connected retrieval and ML capabilities with existing applications.
+
+### 🏋️ Model Training & Evaluation
+
+- Trained and evaluated models using labeled datasets and supervised-learning techniques.
+- Worked with hyperparameter optimization, feature engineering, validation, precision, recall, F1, regression testing, and systematic failure analysis.
+- Built automated evaluation workflows to detect model regressions and production issues.
+
+### 🏗️ Production ML
+
+- Built scalable ML and data pipelines using **Spark, SQL, REST APIs, Docker, Kubernetes, and cloud infrastructure**.
+- Developed monitoring, validation, and automated inference workflows.
+- Worked across data quality, schema validation, governance, and production reliability.
+
+### 🤝 Stakeholder Collaboration
+
+- Worked with technical teams and business stakeholders to identify AI/ML use cases.
+- Translated business requirements into data, model, API, and workflow architectures.
+- Integrated AI capabilities into enterprise applications and operational processes.
+
+### 🛠️ Tech Stack
+
+`Python` • `PyTorch` • `Scikit-learn` • `Pandas`  
+`NLP` • `Embeddings` • `Semantic Search` • `Vector Retrieval`  
+`Spark` • `SQL` • `REST APIs`  
+`Docker` • `Kubernetes` • `Cloud Infrastructure`  
+`Model Evaluation` • `Monitoring` • `Data Validation`
+
+</details>
+
+---
+
+<details>
+<summary><b>🤖 Senior Machine Learning Engineer — United Cloud Technologies</b> <i>(Aug 2024 – Nov 2024 | Dallas, TX)</i></summary>
+
+<br>
+
+Focused on **LLMs, RAG, Agentic AI, semantic retrieval, distributed ML systems, and production model infrastructure**.
+
+### 🤖 Agentic AI
+
+- Built agentic AI and NLP workflows using **Python, multi-step execution, tool calling, contextual retrieval, structured outputs, and model inference**.
+- Developed workflows where models could retrieve information, reason across context, invoke tools, and return structured results.
+- Worked with LangGraph/LangChain-style orchestration for multi-stage AI workflows.
+
+### 🔎 RAG & Semantic Retrieval
+
+- Built production RAG systems using **embeddings, vector databases, semantic search, reranking, LLM prompting, and retrieval evaluation**.
+- Developed retrieval pipelines for enterprise knowledge and document workflows.
+- Evaluated retrieval quality and model outputs through automated and manual failure analysis.
+
+### 🧠 LLM Engineering
+
+- Worked with open-source LLMs and production inference workflows.
+- Worked on fine-tuning, model serving, evaluation, optimization, and deployment.
+- Built reusable components around prompt execution, retrieval, model invocation, and output validation.
+
+### ⚙️ Distributed ML & MLOps
+
+- Built distributed training, inference, and evaluation pipelines using **PyTorch, Kafka, Spark, PySpark, FastAPI, Docker, and Kubernetes**.
+- Used MLflow and CI/CD workflows for experiment tracking, model lifecycle management, testing, and deployment.
+- Implemented observability and monitoring for production AI services.
+
+### 🛠️ Tech Stack
+
+**LLMs / Agents:**  
+`LangChain` `LangGraph` `RAG` `LLMs` `Tool Calling` `Embeddings`
+
+**ML:**  
+`PyTorch` `TensorFlow` `Scikit-learn`
+
+**Data:**  
+`Kafka` `Spark` `PySpark` `SQL`
+
+**Infrastructure:**  
+`FastAPI` `Docker` `Kubernetes` `MLflow` `CI/CD`
+
+</details>
+
+---
+
+<details>
+<summary><b>🧠 Machine Learning Engineer — Silicon Matrix</b> <i>(May 2021 – Jun 2022 | Hyderabad, India)</i></summary>
+
+<br>
+
+Worked across **machine learning, deep learning, NLP, computer vision, model serving, and ML infrastructure**.
+
+### 🏋️ Model Development
+
+- Trained and deployed machine-learning and deep-learning models using **Python, PyTorch, TensorFlow, Scikit-learn, and OpenCV**.
+- Worked across NLP, computer vision, classification, retrieval, and representation-learning use cases.
+- Built reusable pipelines for preprocessing, training, fine-tuning, evaluation, and inference.
+
+### ⚡ ML Inference
+
+- Built Python/C++ ML-serving infrastructure for production model execution.
+- Worked on model loading, preprocessing, inference, post-processing, and serving.
+- Improved inference efficiency through batching, memory reuse, runtime tuning, and profiling.
+
+### 🧩 Performance Engineering
+
+- Worked with C++, CUDA, and low-level ML execution paths.
+- Profiled CPU/GPU behavior, memory usage, synchronization, and execution bottlenecks.
+- Built benchmarking utilities for latency, throughput, resource utilization, and regression testing.
+
+### 🏗️ ML Infrastructure
+
+- Developed reusable infrastructure for model training, serving, evaluation, monitoring, and retraining.
+- Worked with Docker, Kubernetes, Linux, CI/CD, and cloud-based ML environments.
+- Improved reproducibility and reliability across experimentation and deployment workflows.
+
+### 🛠️ Tech Stack
+
+`Python` • `C++` • `CUDA`  
+`PyTorch` • `TensorFlow` • `Scikit-learn` • `OpenCV`  
+`NLP` • `Computer Vision` • `Deep Learning`  
+`Docker` • `Kubernetes` • `Linux`  
+`Model Serving` • `Profiling` • `Benchmarking`
+
+</details>
+
+---
+
+<details>
+<summary><b>📊 Data Scientist — Focus Softnet</b> <i>(Jan 2021 – Apr 2021 | Hyderabad, India)</i></summary>
+
+<br>
+
+Started my professional AI/ML journey working across **data science, NLP, machine learning, analytics, and backend integrations**.
+
+### 📊 Data Science & Machine Learning
+
+- Built machine-learning and data-processing workflows using **Python, Pandas, NumPy, Scikit-learn, and SQL**.
+- Worked on data preprocessing, feature engineering, classification, analysis, and model evaluation.
+- Built reusable utilities for model execution, validation, and performance measurement.
+
+### 💬 NLP
+
+- Applied **NLTK and spaCy** to text-processing and NLP workflows.
+- Worked with preprocessing, tokenization, feature extraction, text classification, and unstructured data analysis.
+
+### 🔌 Backend & Integration
+
+- Built REST APIs and backend integrations for exposing data and ML capabilities.
+- Worked with structured testing and reusable software components.
+- Connected ML outputs with downstream applications and analytical workflows.
+
+### 🛠️ Tech Stack
+
+`Python` • `Pandas` • `NumPy` • `Scikit-learn`  
+`SQL` • `NLTK` • `spaCy`  
+`REST APIs` • `Data Processing` • `Machine Learning`
+
+</details>
+
+---
+
+# 🛠️ Technology Stack
+
+## 🧠 AI / Machine Learning
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge&logoColor=black)
 
-**Focus Areas:** `Feature Engineering` • `Classification & Regression` • `Model Evaluation` • `Data-driven Modeling` • `Statistical Analysis` • `Experimentation & Validation` 
+**Focus:**  
+`Machine Learning` • `Deep Learning` • `LLMs` • `VLMs` • `NLP`  
+`Computer Vision` • `Model Training` • `Fine-Tuning` • `Evaluation`
 
-### 📊 Data Analysis & Visualization
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+---
 
-**Specialties:** `KPI Tracking` • `Dashboard Design` • `Visual Storytelling` • `Trend & Variance Analysis` • `Operational Reporting` • `Policy & Program Analytics`
+## 🤖 Agentic AI & LLM Engineering
 
-### ☁️ Cloud & Data Platforms
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+`AI Agents` • `Agentic AI` • `LangGraph` • `LangChain`  
+`MCP` • `Tool Calling` • `RAG` • `Embeddings`  
+`Vector Search` • `Reranking` • `Human-in-the-Loop`
+
+---
+
+## 💻 Programming
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+`Python` • `C++` • `C` • `Java` • `Go`  
+`JavaScript / TypeScript` • `SQL` • `Bash`
+
+---
+
+## 🌊 Data & Distributed Systems
+
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
 
-**Platforms:** `SageMaker` • `S3` • `Lambda` • `EKS` • `Redshift` • `EMR` • `Snowflake` • `BigQuery` • `Flink`
+`Apache Spark` • `PySpark` • `Kafka`  
+`Apache Beam` • `GCP Dataflow` • `Airflow`  
+`Databricks` • `Snowflake` • `BigQuery`
 
-### 🗄️ Databases & Data Engineering
+---
+
+## ☁️ Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+`AWS` • `GCP` • `Azure`  
+`Docker` • `Kubernetes` • `Terraform` • `Helm`  
+`CI/CD` • `GitOps` • `Distributed Systems`
+
+---
+
+## 🔌 Backend & APIs
+
+`FastAPI` • `Flask` • `REST` • `gRPC`  
+`Spring Boot` • `Node.js` • `Microservices`
+
+---
+
+## 🗄️ Databases & Retrieval
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
-**Skills:** `SQL` • `T-SQL` • `PL/SQL` • `ETL / ELT Pipelines` • `Data Validation` • `Reporting Automation` • `Data Quality Checks` 
+`PostgreSQL` • `MongoDB` • `Redis`  
+`Vector Databases` • `FAISS` • `ChromaDB`  
+`Semantic Search` • `Embedding Retrieval`
 
-### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+---
 
-</div>
+## 📈 Monitoring & Observability
 
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
-</div>
+`Prometheus` • `Grafana` • `Datadog`  
+`OpenTelemetry` • `Splunk`  
+`Logging` • `Metrics` • `Tracing` • `Alerting`
 
-## 🎓 Education
+---
+
+# 🚀 Selected Project Areas
+
+### 🤖 AI Agent Platform
+
+Built agentic workflows supporting multi-step reasoning and execution using tool calling, orchestration, MCP-style integrations, state management, validation, retries, and human approval.
+
+---
+
+### 🔎 RAG & Retrieval Evaluation
+
+Built semantic retrieval pipelines using embeddings, vector databases, candidate retrieval, reranking, source-grounded generation, and retrieval-quality evaluation.
+
+---
+
+### 👁️ Multimodal Vision-Language Systems
+
+Developed multimodal workflows combining object detection, feature matching, image embeddings, semantic similarity, retrieval, and vision-language inference.
+
+---
+
+### ⚡ LLM Inference Optimization
+
+Worked on LLM-serving optimization including batching, KV-cache management, quantization, memory profiling, and latency/throughput benchmarking.
+
+---
+
+### 🏗️ Distributed ML Serving
+
+Built scalable model-serving architectures using Python, C++, FastAPI/gRPC, Kubernetes, asynchronous execution, distributed processing, monitoring, and failure recovery.
+
+---
+
+### 📊 ML Evaluation & Monitoring
+
+Built automated frameworks for evaluating model quality, retrieval performance, latency, throughput, resource utilization, regressions, and production behavior.
+
+---
+
+# 🎓 Education
 
 <table>
 <tr>
+
 <td align="center" width="50%">
 
 ### 🎓 Master of Science in Computer Science
+
 **Florida State University**  
-Tallahassee, FL, USA  
-📅 Graduated: May 2024
+Tallahassee, Florida, USA  
+**Graduated: May 2024**
 
 </td>
+
 <td align="center" width="50%">
 
-### 🎓 Bachelor of Technology in computer science
-**SRM University**  
+### 🎓 Bachelor of Technology in Computer Science
+
+**SRM University, AP**  
 India  
-📅 Graduated: May 2022
+**Graduated: May 2022**
 
 </td>
+
 </tr>
 </table>
 
 ---
 
-## 💼 Professional Journey
+# 🔭 What I'm Interested In
 
-<details open>
-<summary><b>🍎 AI/ML Engineer @ Apple</b> <i>(Jun 2026 – Present)</i></summary>
-<br>
+I'm especially interested in building systems across:
 
-### 🤖 AI/ML Model Development
-- Develop and improve **production AI/ML solutions using Python**, supporting model experimentation, evaluation, inference, and integration into large-scale applications.
-- Build reusable ML components and workflows that improve the reliability, scalability, and production readiness of AI systems.
-- Collaborate with machine learning engineers and researchers to translate model requirements into reliable production capabilities.
-
-### 🧠 LLM Evaluation & Validation
-- Create automated **LLM evaluation and validation pipelines** to measure response quality, detect model regressions, and identify prompt, data, and infrastructure failures.
-- Define validation scenarios for model accuracy, relevance, consistency, safety, latency, and production reliability.
-- Analyze evaluation results and production behavior to identify opportunities for model and system improvement.
-
-### ⚡ Inference & ML Services
-- Build and integrate scalable **model inference services and REST APIs** that connect machine learning models with internal applications and data workflows.
-- Validate inference endpoints for latency, throughput, reliability, scalability, and deployment readiness.
-- Optimize ML serving workflows to support reliable, high-performance model execution across distributed environments.
-
-### 📊 Data & ML Pipelines
-- Develop reliable **data ingestion, preprocessing, feature validation, and model evaluation pipelines** for production AI/ML systems.
-- Implement automated checks to detect missing data, schema changes, distribution shifts, and data-quality issues before model execution.
-- Support ML workloads operating across **Kubernetes, virtual machines, and GCP environments**.
-
-### 📈 ML Observability & Optimization
-- Monitor **model quality, inference latency, throughput, error rates, availability, and resource utilization** across production ML services.
-- Build observability dashboards and automated alerts using **Datadog, Prometheus, and Grafana** to accelerate incident detection and root-cause analysis.
-- Troubleshoot failures across model, prompt, data, API, and infrastructure layers and implement long-term reliability improvements.
-
-### 🤝 Cross-Functional AI Delivery
-- Collaborate with ML engineers, researchers, software engineers, product stakeholders, and partner teams to deliver reliable AI platform capabilities.
-- Participate in design reviews, code reviews, testing, technical documentation, and knowledge-sharing sessions.
-- Support scoped AI/ML features from requirements and implementation through validation, deployment, monitoring, and production support.
+- Agentic AI
+- AI Agents
+- Large Language Models
+- Applied AI
+- Forward-Deployed AI
+- RAG & Retrieval
+- Model Training & Evaluation
+- Computer Vision
+- Multimodal AI
+- ML Infrastructure
+- AI Platforms
+- Model Serving
+- MLOps / LLMOps
+- Distributed AI Systems
 
 ---
 
-## 🛠️ Tech Stack
+# 🤝 Let's Connect
 
-**AI / Machine Learning:**  
-`Machine Learning` `LLMs` `Model Evaluation` `Prompt Engineering` `Model Inference`
+I'm always interested in discussing **AI agents, LLM systems, applied AI, RAG, machine learning, computer vision, ML infrastructure, and production AI engineering**.
 
-**Programming & APIs:**  
-`Python` `REST APIs` `Automated Testing`
+<div align="center">
 
-**Data & ML Pipelines:**  
-`Data Ingestion` `Data Validation` `Feature Processing` `Evaluation Pipelines`
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushal-eshwar-reddy-gudibandi-b92420167/)
+[![Email](https://img.shields.io/badge/Email-kushalgudibandi@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kushalgudibandi@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kushal-eshwar.github.io/PortfolioWebsite/)
 
-**Cloud & Infrastructure:**  
-`GCP` `Kubernetes` `Virtual Machines` `Distributed Systems`
-
-**Monitoring & Observability:**  
-`Datadog` `Prometheus` `Grafana` `Production Monitoring`
-
-</details>
-
-
-<details>
-<summary><b>🎯 AI/ML Software Engineer @ Florida Department of Revenue</b> <i>(Nov 2024 – May 2026)</i></summary>
-<br>
-
-### 🧠 Applied AI, Analytics & Automation
-- Applied **AI-assisted analytics** to manage and optimize **interstate child support case data**, ensuring compliance with federal and state regulations.
-- Improved **CAMS system accuracy** by identifying and correcting data inconsistencies using **rule-based and statistical validation techniques**.
-- Developed **automated SQL and SAS pipelines** for federal and state reporting, reducing manual processing effort by **40%**.
-- Built **Power BI dashboards** to track KPIs such as **case resolution rate, processing time, and compliance adherence**, enabling data-driven decision-making.
-
-### 📊 Advanced Analytics & Decision Support
-- Performed **trend analysis, variance analysis, and forecasting** on large-scale program datasets to support **policy evaluation and operational planning**.
-- Translated complex analytical outputs into **executive-ready insights and visual summaries** for leadership and stakeholders.
-- Collaborated cross-functionally with **IT, data engineering, and business teams** to validate data integrity and ensure **HIPAA-compliant analytics workflows**.
-
-### 🛡️ Data Quality, Governance & Compliance
-- Designed **data quality and validation frameworks**, reducing discrepancies by **35%** and improving end-to-end analytical reliability.
-- Supported **CMS audits and regulatory submissions** by preparing **validated datasets, quality assurance reports, and documentation**.
-- Ensured adherence to **HIPAA, CMS reporting standards, and state/federal data governance policies** across all analytics workflows.
-
-### ☁️ Analytics Operations & Reporting
-- Automated recurring reporting workflows and compliance extracts using **SQL and SAS**, improving timeliness and audit readiness.
-- Maintained analytics pipelines supporting **operational monitoring, compliance tracking, and performance measurement**.
-
----
-
-## 🛠️ Tech Stack (AI / Analytics)
-
-### 📊 Data & AI Analytics
-`SQL (T-SQL, PL/SQL)` · `SAS` · `Python (Pandas, NumPy)`
-
-### 📈 Business Intelligence & Visualization
-`Power BI (DAX, KPI Dashboards, Trend Analytics)`
-
-### 🤖 AI Techniques (Applied)
-Descriptive & Predictive Analytics · Trend & Variance Analysis ·  
-Rule-Based Anomaly Detection · Data Quality Frameworks ·  
-AI-Assisted Reporting Automation
-
-### 🗄️ Databases & Systems
-`Oracle` · `SQL Server` · `PostgreSQL` · `CAMS`
-
-### 🛡️ Compliance & Governance
-HIPAA Compliance · CMS Reporting Standards ·  
-State & Federal Data Governance · Audit-Ready Data Pipelines
-
-### 🔄 Workflow & Collaboration
-`Azure DevOps` · `ServiceNow` · `JIRA` · `Visio / Lucidchart`
-
-</details>
-
-<details>
-<summary><b>🛡️ Machine Learning Engineer @ United Cloud Technologies</b> <i>(Jul 2024 – Nov 2024)</i></summary>
-<br>
-
-
-### 🤖 Multi-Agent RAG & LLM Platforms
-- 🧠 Architected **multi-agent RAG framework** using **LangGraph + LangChain**
-  - ✨ Reduced manual research workload by **40%**
-  - 🤖 Built specialized analyst agents for **sentiment analysis, research, and summarization**
-- ⚡ Optimized **LLM inference at scale**
-  - 📉 Achieved **35% lower latency** and **40% reduced memory usage**
-  - 🎯 Deployed **LoRA fine-tuned LLaMA-3.1-8B** using **vLLM**
-- 🏗️ Designed **production-grade LLM infrastructure**
-  - 📊 Handling **50K+ predictions/minute** with **99.99% uptime**
-  - 🔄 Automated drift detection and instant rollback using **ArgoCD**
-
----
-
-### 🔍 AI-Driven Risk & Anomaly Detection
-- 🔒 Built **enterprise-scale anomaly detection systems**
-  - 📈 Improved detection recall by **15–20%** using ML-assisted rules and statistical models
-  - ⚡ Maintained **sub-second inference latency**
-- 📊 Implemented **data validation and drift monitoring**
-  - 🔍 Reduced data discrepancies by **35%**
-  - 🚨 Real-time alerts for schema and distribution shifts
-
----
-
-### ⚙️ LLMOps & MLOps Automation
-- 🔧 Built **LLMOps / AIOps pipelines**
-  - 🚀 Improved model deployment velocity by **45%**
-  - 🔄 CI/CD pipelines enabling safe rollout and instant rollback
-- 📉 Optimized infrastructure efficiency
-  - 💰 Reduced compute and memory costs by **30–40%**
-  - 🧩 Kubernetes-native autoscaling for inference workloads
-- 📊 End-to-end observability
-  - 🎯 **Prometheus + Grafana** monitoring with **<60s incident detection**
-
----
-
-### 📊 Applied AI for Decision Intelligence
-- 🧠 Delivered **AI-assisted analytics** for operational and compliance insights
-- 📈 Built executive dashboards for **KPI monitoring, forecasting, and risk analysis**
-- 🔐 Designed AI workflows aligned with **HIPAA, CMS, and data governance standards**
-
----
-
-### 🛠️ Tech Stack
-**AI / LLMs:**  
-`LangChain` `LangGraph` `LLaMA-3.x` `LoRA` `vLLM` `RAG` `Embeddings`
-
-**MLOps / LLMOps:**  
-`MLflow` `ArgoCD` `Airflow` `CI/CD` `Drift Detection`
-
-**Data & Analytics:**  
-`Python` `SQL` `SAS` `Pandas` `NumPy` `Power BI`
-
-**Infrastructure:**  
-`Docker` `Kubernetes` `AWS` `Azure` `Prometheus` `Grafana`
-
-
-</details>
-
-
+</div>
