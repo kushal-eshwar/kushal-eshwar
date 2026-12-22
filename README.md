@@ -480,7 +480,7 @@ India
 ---
 
 <details>
-<summary><b>📊 Data Scientist @ Focus Softnet</b> <i>(Jan 2021 – Apr 2021)</i></summary>
+<summary><b>📊 Data Scientist @ Focus Softnet.*Jan 2020 – Apr 2021)</i></summary>
 
 <br>
 
