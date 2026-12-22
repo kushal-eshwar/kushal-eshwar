@@ -201,7 +201,6 @@
 
 **Florida State University**  
 Tallahassee, FL, USA  
-📅 Graduated: May 2024
 
 </td>
 
@@ -211,7 +210,6 @@ Tallahassee, FL, USA
 
 **SRM University, AP**  
 India  
-📅 Graduated: May 2022
 
 </td>
 </tr>
